@@ -1,5 +1,3 @@
-import { overviewStats } from "@/mocks/services";
-
 export default function Hero() {
   return (
     <section
@@ -11,7 +9,7 @@ export default function Hero() {
 
       <div className="relative w-full px-6 md:px-10 max-w-[1400px] mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-end">
-          <div className="lg:col-span-8">
+          <div className="lg:col-span-12">
             <div className="font-mono text-[11px] uppercase tracking-[0.25em] text-foreground-500 mb-4">
               Industrial Design / Service Request Portal
             </div>
@@ -39,35 +37,6 @@ export default function Hero() {
                 <i className="ri-flow-chart"></i>
                 查看合作流程
               </a>
-            </div>
-          </div>
-
-          <div className="lg:col-span-4">
-            <div className="rounded-xl border border-background-200 bg-background-50/80 backdrop-blur-sm p-5">
-              <div className="flex items-center justify-between mb-4">
-                <div className="font-mono text-[10px] uppercase tracking-[0.2em] text-foreground-500">
-                  Portal Overview · Live
-                </div>
-                <div className="text-[10px] font-mono text-accent-700 flex items-center gap-1">
-                  <i className="ri-arrow-up-line"></i>+12.4%
-                </div>
-              </div>
-              <div className="grid grid-cols-2 gap-x-4 gap-y-5">
-                {overviewStats.map((s) => (
-                  <div key={s.label}>
-                    <div className="flex items-center gap-1.5 text-[10px] font-mono uppercase tracking-widest text-foreground-500">
-                      <i className={`${s.icon} text-[12px]`}></i>
-                      {s.label}
-                    </div>
-                    <div className="mt-1 flex items-baseline gap-1">
-                      <span className="font-heading text-2xl font-semibold text-foreground-950">
-                        {s.value}
-                      </span>
-                      <span className="text-xs text-foreground-500">{s.unit}</span>
-                    </div>
-                  </div>
-                ))}
-              </div>
             </div>
           </div>
         </div>
